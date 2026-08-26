@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Restaurant Campestre Melchorita: comida peruana, platos marinos y momentos familiares en Cañete.">
+    <title>Melchorita | Restaurant Campestre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="#inicio"><img src="assets/logo.png" alt="Logo Restaurant Campestre Melchorita"></a>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#nosotros">Nosotros</a><a href="#platos">Más vendidos</a><a href="#carta">Carta</a><a
+                href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a><a
+                class="button button-gold button-small" href="#reservas">Reservar</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal reveal-up">
+                <p class="eyebrow gold">Tradición y naturaleza en Cañete</p>
+                <h1>Restaurant Campestre<br>Melchorita</h1>
+                <p class="hero-subtitle">Sabor que nace de nuestra tierra</p>
+                <div class="hero-actions"><a class="button button-gold" href="#carta">Ver carta</a><a
+                        class="button button-outline" href="#ubicacion">Cómo llegar <span>↗</span></a></div>
+            </div><a class="scroll-down" href="#nosotros" aria-label="Bajar a la siguiente sección">↓</a>
+        </section>
+
+        <section class="section intro" id="nosotros">
+            <div class="section-heading center reveal">
+                <p class="eyebrow">Nuestra historia</p>
+                <h2>Bienvenidos a Melchorita</h2>
+                <p>Somos un restaurante campestre ubicado en un entorno natural único, donde la tradición culinaria
+                    peruana se encuentra con el calor de hogar. Disfruta recetas familiares, ingredientes frescos y una
+                    atención cercana.</p>
+            </div>
+            <div class="features">
+                <article class="feature-card reveal reveal-left"><span class="icon">♧</span>
+                    <h3>Ambiente campestre</h3>
+                    <p>Amplios jardines, aire puro y espacios para disfrutar en familia.</p>
+                </article>
+                <article class="feature-card reveal reveal-up"><span class="icon">♨</span>
+                    <h3>Cocina peruana</h3>
+                    <p>Recetas tradicionales preparadas con sabor casero y productos locales.</p>
+                </article>
+                <article class="feature-card reveal reveal-right"><span class="icon">♡</span>
+                    <h3>Atención familiar</h3>
+                    <p>Un servicio cálido para que te sientas como en casa.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-sand" id="platos">
+            <div class="section-title reveal">
+                <div>
+                    <p class="eyebrow">Los más solicitados</p>
+                    <h2>Platos más vendidos</h2>
+                </div><a class="outline-link" href="#carta">Ver carta completa →</a>
+            </div>
+            <div class="popular-grid">
+                <article class="popular-card reveal reveal-up"><img src="assets/ceviche-mixto.jpg" alt="Ceviche mixto"
+                        loading="lazy">
+                    <div>
+                        <h3>Ceviche mixto</h3>
+                        <p>Pescado y mariscos frescos marinados en limón, con cebolla, camote y choclo.</p><strong>S/
+                            30.00</strong>
+                    </div>
+                </article>
+                <article class="popular-card reveal reveal-up delay-1"><img src="assets/chancho-caja-china.jpg"
+                        alt="Chancho a la caja china" loading="lazy">
+                    <div>
+                        <h3>Chancho a la caja china</h3>
+                        <p>Carne tierna y crocante, acompañada de papas, ensalada y salsas de la casa.</p><strong>S/
+                            30.00</strong>
+                    </div>
+                </article>
+                <article class="popular-card reveal reveal-up delay-2"><img src="assets/arroz-con-pato.jpg"
+                        alt="Arroz con pato" loading="lazy">
+                    <div>
+                        <h3>Arroz con pato</h3>
+                        <p>Clásica receta norteña con arroz al cilantro, pato y salsa criolla.</p><strong>S/
+                            25.00</strong>
+                    </div>
+                </article>
+                <article class="popular-card reveal reveal-up delay-3"><img src="assets/sopa-seca.jpg" alt="Sopa seca"
+                        loading="lazy">
+                    <div>
+                        <h3>Sopa seca</h3>
+                        <p>Fideos sazonados al estilo chinchano, perfectos con carapulcra o cau cau.</p><strong>Desde S/
+                            20.00</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="carta">
+            <div class="section-heading center reveal">
+                <p class="eyebrow">Explora nuestros sabores</p>
+                <h2>Nuestra Carta</h2>
+                <p>Platos criollos, marinos, bebidas y cócteles para compartir.</p>
+            </div>
+            <div class="menu-category reveal">
+                <div class="category-heading">
+                    <h3>Platos principales</h3><span>Especialidades de la casa</span>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Sopa seca c/ huancaína</h4>
+                            <p>Fideos sazonados con crema huancaína.</p>
+                        </div><b>S/ 20</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Sopa seca con carapulcra</h4>
+                            <p>Clásica combinación chinchana.</p>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Sopa seca con cau cau</h4>
+                            <p>Sabor casero acompañado de cau cau.</p>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Pollada</h4>
+                            <p>Pollo sazonado con acompañamientos criollos.</p>
+                        </div><b>S/ 20</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Arroz con pato</h4>
+                            <p>Arroz verde, pato tierno y salsa criolla.</p>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Caja china</h4>
+                            <p>Carne crocante preparada al estilo campestre.</p>
+                        </div><b>S/ 30</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Pachamanca</h4>
+                            <p>Carnes y tubérculos de forma tradicional.</p>
+                        </div><b>S/ 35</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Cuy chactado</h4>
+                            <p>Cuy crocante con papas y ensalada.</p>
+                        </div><b>S/ 45</b>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-category marine reveal">
+                <div class="category-heading">
+                    <h3>Platos marinos</h3><span>Frescura del mar en Cañete</span>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-item">
+                        <div>
+                            <h4>Leche de tigre</h4>
+                        </div><b>S/ 15</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Dúo de pescado</h4>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Dúo mixto</h4>
+                        </div><b>S/ 30</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Trío</h4>
+                        </div><b>S/ 35</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Ceviche de pescado</h4>
+                        </div><b>S/ 20</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Ceviche mixto</h4>
+                        </div><b>S/ 30</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Chicharrón de pescado</h4>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Chicharrón mixto</h4>
+                        </div><b>S/ 30</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Sudado de pescado</h4>
+                        </div><b>S/ 20</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Parihuela mixta</h4>
+                        </div><b>S/ 35</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Arroz con marisco</h4>
+                        </div><b>S/ 25</b>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <h4>Pescado frito</h4>
+                        </div><b>S/ 30</b>
+                    </div>
+                </div>
+            </div>
+            <div class="two-columns">
+                <div class="menu-category reveal">
+                    <div class="category-heading">
+                        <h3>Tríos criollos</h3>
+                    </div>
+                    <div class="menu-items single">
+                        <div class="menu-item">
+                            <div>
+                                <h4>Trío criollo 1</h4>
+                                <p>Sopa seca con carapulcra, arroz con pato y presa de caja china.</p>
+                            </div><b>S/ 35</b>
+                        </div>
+                        <div class="menu-item">
+                            <div>
+                                <h4>Trío criollo 2</h4>
+                                <p>Sopa seca con cau cau y arroz con pato.</p>
+                            </div><b>S/ 35</b>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category reveal">
+                    <div class="category-heading">
+                        <h3>Bebidas tradicionales</h3>
+                    </div>
+                    <div class="menu-items single">
+                        <div class="menu-item">
+                            <div>
+                                <h4>Jarra de chicha de 1 L</h4>
+                            </div><b>S/ 12</b>
+                        </div>
+                        <div class="menu-item">
+                            <div>
+                                <h4>Jarra de maracuyá de 1 L</h4>
+                            </div><b>S/ 12</b>
+                        </div>
+                        <div class="menu-item">
+                            <div>
+                                <h4>Limonada frozen de 1 L</h4>
+                            </div><b>S/ 15</b>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="download-box reveal">¿Prefieres la carta completa en formato digital? <a
+                    href="assets/menu-melchorita.pdf" download>Descargar menú PDF ↗</a></div>
+        </section>
+
+        <section class="section experience section-sand">
+            <div class="section-heading center reveal">
+                <p class="eyebrow">Momentos únicos</p>
+                <h2>Vive la experiencia Melchorita</h2>
+                <p>Disfruta nuestros jardines, comida familiar y espacios al aire libre para compartir.</p>
+            </div>
+            <div class="gallery"><img class="reveal reveal-left" src="assets/experiencia-1.jpg"
+                    alt="Familia disfrutando" loading="lazy"><img class="reveal reveal-up"
+                    src="assets/experiencia-2.jpg" alt="Áreas verdes" loading="lazy"><img class="reveal reveal-right"
+                    src="assets/experiencia-3.jpg" alt="Parque Zonal Chavin de Huantar" loading="lazy"></div>
+        </section>
+
+        <section class="section location" id="ubicacion">
+            <div class="location-copy reveal reveal-left">
+                <p class="eyebrow">Cómo encontrarnos</p>
+                <h2>Te esperamos<br>en el campo</h2>
+                <p class="location-line">⌖ <span><b>Dirección</b>Jr. Cajamarca, Quilamana, Cañete</span></p>
+                <p class="location-line">◷ <span><b>Horario</b>Martes a domingo: 11:00 am – 6:00 pm</span></p>
+                <p class="location-line">☎ <span><b>Teléfonos</b>976 330 835 - 902 561 922</span></p><a
+                    class="button button-dark" href="https://maps.app.goo.gl/HvKibNBs4RhpSAYh9" target="_blank"
+                    rel="noopener">Ver en Google Maps ↗</a>
+            </div>
+            <div class="map-wrapper reveal reveal-right"><iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1944.2135038307845!2d-76.3792433!3d-12.9445056!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x910ff7002916b8af%3A0xee33824fdfde555f!2sRestaurant%20campestre%20Melchorita!5e0!3m2!1ses-419!2spe!4v1786495460329!5m2!1ses-419!2spe"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        </section>
+
+        <section class="reservation" id="reservas">
+            <div class="reveal reveal-up">
+                <p class="eyebrow">Estamos en contacto</p>
+                <h2>¿Planeas visitarnos este fin de semana?</h2>
+                <p>Reserva una mesa para tu familia o consulta por eventos privados.</p>
+                <div class="reservation-actions"><a class="button whatsapp" href="https://wa.me/976330835"
+                        target="_blank" rel="noopener">Escríbenos por WhatsApp</a><a class="button button-dark"
+                        href="tel:+51976330835">Llamar directo</a></div>
+                <div class="social-section">
+                    <p class="social-title">Síguenos en nuestras redes sociales</p>
+                    <p class="social-subtitle">No te pierdas nuestras promociones, novedades y platos especiales.</p>
+
+                    <div class="social-actions">
+                        <a class="button social-button tiktok" href="https://www.tiktok.com/@restaurantemelchorita"
+                            target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-tiktok"></i>
+                            TikTok
+                        </a>
+
+                        <a class="button social-button facebook" href="https://www.facebook.com/profile.php?id=61590184801038&locale=es_LA#"
+                            target="_blank" rel="noopener noreferrer">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+        <div class="footer-grid">
+            <div class="footer-about"><img src="assets/logo.png" alt="Melchorita" class="footer-logo">
+                <p>Auténtico sabor peruano en el hermoso valle de Cañete. Compartimos tradición y el calor de hogar.</p>
+            </div>
+            <div>
+                <h4>Enlaces rápidos</h4><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a
+                    href="#platos">Más vendidos</a><a href="#carta">Carta</a><a href="#ubicacion">Ubicación</a>
+            </div>
+            <div>
+                <h4>Contacto</h4>
+                <p>Jr cajamarca, Quilamana Cañete</p>
+                <p>reservas@melchorita.pe</p>
+                <p>+51 976 330 835</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 Restaurant Campestre Melchorita. Todos los derechos
+                reservados.</span><span>Hecho con ♥ para compartir nuestra tradición.</span></div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } }); }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+        const toggle = document.querySelector('.menu-toggle'); const nav = document.querySelector('.main-nav');
+        toggle.addEventListener('click', () => { nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', nav.classList.contains('open')); });
+        document.querySelectorAll('.main-nav a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
+    </script>
+</body>
+
+</html>
